@@ -22,6 +22,15 @@ Download the binary for your operating system from the latest [release](https://
 
 ## Usage
 
+Parquet EDML Generator (PEG) writes the EDML definition to standard output.
+It uses the input file name as `source` and derives `destinationTable` by removing the final extension and converting the remaining name to `UPPER_SNAKE_CASE`.
+For example, `salesOrders.parquet` maps to `SALES_ORDERS`.
+The generated `description` identifies PEG as the tool that created the mapping.
+
+To show help, replace `<parquet file>` in the commands below with `-h` or `--help`.
+The `-V` or `--version` option reads the project version from `pom.xml` in the current directory.
+After building the JAR, run `java -jar target/parquet-edml-generator.jar --version` from the PEG project root.
+
 ### Windows
 
 Run on your local PC:
